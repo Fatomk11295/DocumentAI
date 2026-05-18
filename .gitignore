@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# HuggingFace model cache (large, downloaded automatically on first run)
+# ~/.cache/huggingface/ is outside the project, but just in case:
+*.bin
+*.safetensors
+
+# Test outputs
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Assignment review PDF (not needed in repo)
+NLP_Summarization_Engineering_Assignment_1_Review.pdf

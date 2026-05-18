@@ -1,0 +1,39 @@
+# ── Python version ──────────────────────────
+# python >= 3.14.3
+
+# ── PDF extraction (extract_pdf_text.py) ────
+pymupdf          # text/images from PDFs
+
+# ── Word extraction (extract_docx_text.py) ──
+python-docx      # paragraphs, tables from .docx
+
+# ── Image processing & OCR (both files) ─────
+Pillow           # image handling
+pytesseract      # OCR via Tesseract
+
+# ── Vectorization (vectorizer.py) ────────────────────────────
+scikit-learn     # TF-IDF vectorization (TfidfVectorizer); cosine similarity in search
+numpy            # matrix operations
+
+# ── Language / text processing (sentence_tokenizer.py) ──────
+nltk             # sent_tokenize, word_tokenize, pos_tag, WordNetLemmatizer
+# spacy          # alternative to nltk
+
+# NLTK data downloads required (run once):
+#   nltk.download('punkt')
+#   nltk.download('punkt_tab')
+#   nltk.download('wordnet')
+#   nltk.download('averaged_perceptron_tagger_eng')
+
+# ── Summarization (summarizer.py) ───────────
+sumy             # LexRank / TextRank extractive summarisation
+
+# ── Semantic Search (semantic_search.py) ────
+sentence-transformers  # nomic-embed-text-v1.5 dense embeddings + cosine search
+einops                 # required by nomic-embed-text-v1.5 rotary attention
+
+# ── Planned ─────────────────────────────────
+# streamlit
+
+# ── System dependency (Homebrew) ────────────
+# brew install tesseract
